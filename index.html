@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Tarot</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <h1>🔮 あなたの誕生日<br />タロットカード</h1>
+
+    <p>生年月日を入力してください</p>
+
+    <form
+      id="birthday-form"
+      onsubmit="
+        showCard();
+        return false;
+      "
+    >
+      <label for="birthday"> あなたはどんな運命を持って生まれましたか？ </label>
+
+      <input type="date" id="birthday" required />
+
+      <button type="submit">カードを占う</button>
+    </form>
+
+    <div id="result"></div>
+  </body>
+</html>
